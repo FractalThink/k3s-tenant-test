@@ -4,4 +4,4 @@ metadata:
   name: site
 data:
   index.html: |
-    k3s-tenant-test rev 2
+    k3s-tenant-test rev 3
