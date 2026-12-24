@@ -10,7 +10,7 @@ spec:
   template:
     metadata:
       labels: { app: site }
-      annotations: { k3s-tenant-test/rev: "2" }
+      annotations: { k3s-tenant-test/rev: "3" }
     spec:
       automountServiceAccountToken: false
       securityContext:
