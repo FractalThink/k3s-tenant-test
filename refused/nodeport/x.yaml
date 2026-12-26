@@ -1,1 +1,1 @@
-{ apiVersion: v1, kind: Service, metadata: { name: refused }, spec: { type: NodePort, selector: { a: b }, ports: [{ port: 80 }] } }
+{ apiVersion: v1, kind: Service, metadata: { name: refused }, spec: { selector: { a: b }, ports: [{ port: 80 }], type: NodePort } }
