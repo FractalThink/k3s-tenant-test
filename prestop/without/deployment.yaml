@@ -5,7 +5,7 @@ spec:
   replicas: 2
   selector: { matchLabels: { app: site } }
   template:
-    metadata: { labels: { app: site }, annotations: { k3s-tenant-test/rev: "prestop-1" } }
+    metadata: { labels: { app: site }, annotations: { k3s-tenant-test/rev: "prestop-2" } }
     spec:
       automountServiceAccountToken: false
       terminationGracePeriodSeconds: 15
